@@ -1,7 +1,9 @@
 Welcome to the twE100-twe100-jorge wiki
+
 Proyecto Agenda
 La idea de este trabajo llamado agenda, aunque al final el trabajo ha terminado por  parecerse más a la aplicación de calendario de los móviles, es que puedas poner notas que te sirvan para organizarte o saber si tienes alguna cosa que hacer algún día o un día límite de entrega del trabajo.
 El trabajo, consta de varios programas, de los cuales, se ligan entre ellos a partir del programa llamado “1.h”. Para hacer que funcione, hay que descargar los programas, incluido el llamado proyecto4.dev, que es el que permitirá que funcione correctamente el programa.
+
 Cómo funciona el programa:
 1) Tras enseñarte el día que es cuando abres el programa, lo que hará el programa es que pongas el día, el mes y el año.
 2) Tras ponerlo, te enseñará cómo es el mes que has pedido en el año que has pedido. El día que pusistes, te lo pone de 
